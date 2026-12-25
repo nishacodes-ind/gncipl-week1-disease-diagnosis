@@ -1,10 +1,10 @@
 # Week 1 Project: Disease Diagnosis Accuracy
 
-**Programme:** PIIP internship, Global Next Consulting India Private Limited (GNCIPL)
-**Week:** 1
-**Project:** 17, Medical Science, from the Week 1 project list
-**Author:** Nisha Kumari
-**Dataset:** Breast Cancer Wisconsin (Diagnostic), UCI Machine Learning Repository, which ships inside scikit-learn
+- **Programme:** PIIP internship, Global Next Consulting India Private Limited (GNCIPL)
+- **Week:** 1
+- **Project:** 17, Medical Science, from the Week 1 project list
+- **Author:** Nisha Kumari
+- **Dataset:** Breast Cancer Wisconsin (Diagnostic), UCI Machine Learning Repository, which ships inside scikit-learn
 
 ## What this project is
 
